@@ -8,20 +8,24 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -42,4 +46,16 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
