@@ -53,10 +53,12 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -69,4 +71,16 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0053-maximum-subarray/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
