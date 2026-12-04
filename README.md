@@ -22,6 +22,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,4 +84,8 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 <!---LeetCode Topics End-->
