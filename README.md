@@ -22,6 +22,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -88,4 +89,12 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
