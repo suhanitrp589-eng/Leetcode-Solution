@@ -26,6 +26,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
+| [0125-valid-palindrome](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -95,6 +96,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0189-rotate-array/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
