@@ -6,6 +6,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0053-maximum-subarray/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -34,6 +35,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -97,6 +99,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0015-3sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0189-rotate-array/) | Medium |
