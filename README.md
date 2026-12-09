@@ -6,6 +6,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0053-maximum-subarray/) | Medium |
@@ -102,6 +103,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0015-3sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -127,4 +129,8 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
