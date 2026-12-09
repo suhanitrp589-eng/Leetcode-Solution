@@ -16,6 +16,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | [0347-top-k-frequent-elements](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -24,12 +25,14 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | [0347-top-k-frequent-elements](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
@@ -120,4 +123,8 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->
