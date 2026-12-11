@@ -46,6 +46,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | [2301-match-substring-after-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -123,6 +124,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | [0189-rotate-array](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0189-rotate-array/) | Medium |
 | [0567-permutation-in-string](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0567-permutation-in-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
