@@ -8,6 +8,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0015-3sum/) | Medium |
+| [0042-trapping-rain-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -94,6 +95,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Graph Theory
@@ -113,6 +115,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0015-3sum/) | Medium |
+| [0042-trapping-rain-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0042-trapping-rain-water/) | Hard |
 | [0125-valid-palindrome](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0189-rotate-array/) | Medium |
@@ -120,6 +123,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0042-trapping-rain-water/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -147,4 +151,8 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
