@@ -21,6 +21,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -55,6 +56,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -140,6 +142,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0189-rotate-array/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,6 +155,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0011-container-with-most-water/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
