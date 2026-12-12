@@ -27,6 +27,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
+| [0076-minimum-window-substring](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0076-minimum-window-substring/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -41,6 +42,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
+| [0076-minimum-window-substring](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0076-minimum-window-substring/) | Hard |
 | [0125-valid-palindrome](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0567-permutation-in-string/) | Medium |
@@ -160,6 +162,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0076-minimum-window-substring](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0567-permutation-in-string/) | Medium |
 ## Monotonic Stack
