@@ -43,6 +43,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0020-valid-parentheses](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0076-minimum-window-substring](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0076-minimum-window-substring/) | Hard |
 | [0125-valid-palindrome](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0125-valid-palindrome/) | Easy |
@@ -137,6 +138,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0042-trapping-rain-water/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
@@ -190,4 +192,8 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
