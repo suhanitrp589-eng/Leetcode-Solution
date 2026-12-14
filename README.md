@@ -20,6 +20,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | [0347-top-k-frequent-elements](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -108,6 +109,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | [0042-trapping-rain-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -184,4 +186,8 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0239-sliding-window-maximum/) | Hard |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 <!---LeetCode Topics End-->
