@@ -140,6 +140,7 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0042-trapping-rain-water/) | Hard |
+| [0155-min-stack](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0155-min-stack/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -196,4 +197,8 @@ A collection of my Leetcode solutions to practice Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0020-valid-parentheses/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0155-min-stack](https://github.com/suhanitrp589-eng/Leetcode-Solution/tree/main/0155-min-stack/) | Medium |
 <!---LeetCode Topics End-->
